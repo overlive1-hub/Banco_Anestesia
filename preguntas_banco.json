@@ -1,0 +1,1352 @@
+{
+  "schema_version": 2,
+  "generated_for": "Banco de preguntas — Beca Anestesiología (PWA + Supabase)",
+  "topics": [
+    "Ventilación Mecánica",
+    "Anestésicos Locales y LAST",
+    "Hipnóticos IV",
+    "Opioides",
+    "Bloqueadores Neuromusculares",
+    "Anestésicos Volátiles",
+    "Vasopresores e Inótropos",
+    "Crisis en Pabellón",
+    "Medicina Perioperatoria"
+  ],
+  "questions": [
+    {
+      "id": "vm-01",
+      "topic": "Ventilación Mecánica",
+      "question": "Un paciente tiene compliance de 40 mL/cmH2O. ¿Qué presión adicional se necesita para entregar un VT de 400 mL (flujo cero, sin componente resistivo)?",
+      "options": [
+        "4 cmH2O",
+        "10 cmH2O",
+        "16 cmH2O",
+        "40 cmH2O"
+      ],
+      "correct_index": 1,
+      "hint": "Usa C = ΔV/ΔP y despeja ΔP.",
+      "explanation_correct": "ΔP = ΔV/C = 400/40 = 10 cmH2O. Es exactamente el cálculo de driving pressure en condiciones estáticas.",
+      "explanation_wrong": "ΔP = ΔV/C = 400 mL / 40 mL/cmH2O = 10 cmH2O. Cuidado con invertir la fórmula."
+    },
+    {
+      "id": "vm-02",
+      "topic": "Ventilación Mecánica",
+      "question": "En VCV, la presión pico sube de 22 a 34 cmH2O pero la meseta se mantiene en 20. ¿Causa más probable?",
+      "options": [
+        "Caída de compliance pulmonar (SDRA)",
+        "Aumento de resistencia (acodadura del TET, broncoespasmo)",
+        "Neumoperitoneo mal tolerado",
+        "Auto-PEEP por atrapamiento aéreo"
+      ],
+      "correct_index": 1,
+      "hint": "¿Qué componente desaparece al medir la meseta con pausa?",
+      "explanation_correct": "Si Pplat no cambia pero Ppeak sí, el componente afectado es el resistivo (Flujo×R), no el elástico. El problema está en vía aérea/circuito.",
+      "explanation_wrong": "Pplat estable descarta problemas de compliance. Ppeak aislada apunta a resistencia: tubo acodado, secreciones o broncoespasmo."
+    },
+    {
+      "id": "vm-03",
+      "topic": "Ventilación Mecánica",
+      "question": "¿Cuál NO es un mecanismo reconocido de daño pulmonar inducido por ventilador (VILI)?",
+      "options": [
+        "Volutrauma",
+        "Atelectrauma",
+        "Baro-hipertrofia",
+        "Biotrauma"
+      ],
+      "correct_index": 2,
+      "hint": "Uno de estos términos no existe en la literatura.",
+      "explanation_correct": "'Baro-hipertrofia' no existe; el término correcto asociado a presión excesiva es barotrauma (ruptura alveolar/neumotórax).",
+      "explanation_wrong": "Los 4 reconocidos son volutrauma, barotrauma, atelectrauma y biotrauma. 'Baro-hipertrofia' es un distractor inventado."
+    },
+    {
+      "id": "vm-04",
+      "topic": "Ventilación Mecánica",
+      "question": "Para calcular el VT protector (6-8 mL/kg) en un paciente obeso, ¿qué peso se usa?",
+      "options": [
+        "Peso real (actual)",
+        "Peso corporal predicho (PBW), según sexo y talla",
+        "Peso ideal ajustado + 20%",
+        "Promedio entre real e ideal"
+      ],
+      "correct_index": 1,
+      "hint": "Es uno de los errores clínicos más frecuentes.",
+      "explanation_correct": "Siempre peso corporal predicho (PBW, fórmula de Devine). El pulmón no crece con el tejido adiposo; usar peso real sobreestima el VT.",
+      "explanation_wrong": "El error más común: el pulmón no crece con la grasa. El VT se basa en PBW, no en peso real."
+    },
+    {
+      "id": "vm-05",
+      "topic": "Ventilación Mecánica",
+      "question": "Según Amato et al. (NEJM 2015), ¿qué parámetro mostró mayor asociación independiente con mortalidad en SDRA?",
+      "options": [
+        "Volumen tidal absoluto",
+        "PEEP absoluta",
+        "Driving pressure (ΔP)",
+        "FiO2"
+      ],
+      "correct_index": 2,
+      "hint": "Integra VT y compliance en un solo número.",
+      "explanation_correct": "La driving pressure (ΔP = VT/Compliance) predijo mejor la mortalidad que VT o PEEP aislados.",
+      "explanation_wrong": "El hallazgo central fue que ΔP —que normaliza el VT a la compliance individual— predice mejor que VT o PEEP por separado."
+    },
+    {
+      "id": "vm-06",
+      "topic": "Ventilación Mecánica",
+      "question": "PROVHILO (Lancet 2014): PEEP alta (12)+reclutamiento vs PEEP baja (≤2), ambos con VT bajo. Hallazgo principal:",
+      "options": [
+        "PEEP alta redujo las complicaciones pulmonares",
+        "Sin diferencia pulmonar, pero PEEP alta causó más hipotensión y vasopresores",
+        "PEEP alta aumentó las complicaciones",
+        "Se detuvo precozmente por daño en grupo PEEP alta"
+      ],
+      "correct_index": 1,
+      "hint": "Piensa en el efecto de PEEP sobre el retorno venoso.",
+      "explanation_correct": "Sin beneficio pulmonar de PEEP alta+reclutamiento, y más inestabilidad hemodinámica. Refuerza individualizar PEEP.",
+      "explanation_wrong": "Hallazgo NEGATIVO para PEEP alta rutinaria. No confundir con IMPROVE (Futier), que comparó estrategia protectora global vs. ninguna."
+    },
+    {
+      "id": "vm-07",
+      "topic": "Ventilación Mecánica",
+      "question": "¿Diferencia fundamental entre espacio muerto de Bohr y de Enghoff?",
+      "options": [
+        "Bohr usa PaCO2; Enghoff usa PACO2",
+        "Bohr mide solo anatómico; Enghoff solo alveolar",
+        "Bohr usa PACO2 alveolar (espacio muerto puro); Enghoff usa PaCO2 arterial, incorporando shunt/V-Q bajo",
+        "Son sinónimos históricos"
+      ],
+      "correct_index": 2,
+      "hint": "Uno se contamina con el efecto del shunt.",
+      "explanation_correct": "Bohr usa PACO2 alveolar → espacio muerto puro. Enghoff sustituye por PaCO2 arterial; como PaCO2≥PACO2 con shunt, mide un índice global de intercambio.",
+      "explanation_wrong": "Es contraintuitivo: Bohr usa la variable alveolar (puro); Enghoff introduce la arterial y arrastra el shunt. No son sinónimos."
+    },
+    {
+      "id": "vm-08",
+      "topic": "Ventilación Mecánica",
+      "question": "En PCV con presión fija de 18 cmH2O aparece neumoperitoneo progresivo. Si no se ajusta la presión, el VT:",
+      "options": [
+        "Aumenta por la presión intraabdominal",
+        "Se mantiene: PCV siempre garantiza volumen",
+        "Cae silenciosamente porque baja la compliance",
+        "El ventilador corrige automáticamente"
+      ],
+      "correct_index": 2,
+      "hint": "¿En qué modo el volumen es la variable dependiente?",
+      "explanation_correct": "En PCV la presión es fija y el volumen es dependiente. Si la compliance cae, el mismo nivel de presión entrega menos VT, y puede pasar inadvertido.",
+      "explanation_wrong": "PCV NO garantiza volumen (eso es VCV/PCV-VG). Con compliance reducida el VT cae, sin alarma salvo que se configure un límite mínimo."
+    },
+    {
+      "id": "vm-09",
+      "topic": "Ventilación Mecánica",
+      "question": "Mecanismo por el que PEEP reduce el gasto cardíaco, especialmente en hipovolemia:",
+      "options": [
+        "Baja la FC por reflejo vagal",
+        "Aumenta la presión intratorácica y reduce el retorno venoso",
+        "Vasodilatación pulmonar que baja la precarga izquierda",
+        "Estimula receptores J que inhiben contractilidad"
+      ],
+      "correct_index": 1,
+      "hint": "Presión negativa fisiológica vs. presión positiva del ventilador.",
+      "explanation_correct": "La ventilación con presión positiva (y PEEP) sube la presión intratorácica, comprime las cavas y reduce la precarga del VD → cae el GC. Más marcado en hipovolemia.",
+      "explanation_wrong": "El mecanismo es mecánico-hemodinámico (menor retorno venoso), no un reflejo vagal ni un efecto directo sobre contractilidad."
+    },
+    {
+      "id": "vm-10",
+      "topic": "Ventilación Mecánica",
+      "question": "Según Nuckton et al. (NEJM 2002), ¿qué parámetro fue predictor independiente de mortalidad en SDRA?",
+      "options": [
+        "Fracción de espacio muerto fisiológico (VD/VT) elevada",
+        "PaO2/FiO2 al ingreso únicamente",
+        "Volumen tidal absoluto",
+        "Pplat > 30 cmH2O"
+      ],
+      "correct_index": 0,
+      "hint": "Base histórica del interés clínico en el espacio muerto.",
+      "explanation_correct": "Una VD/VT elevada es predictor independiente de mortalidad en SDRA; motivó el interés en monitorizar espacio muerto.",
+      "explanation_wrong": "Aunque PaO2/FiO2 y Pplat importan, el hallazgo específico de Nuckton fue sobre la fracción de espacio muerto fisiológico."
+    },
+    {
+      "id": "vm-11",
+      "topic": "Ventilación Mecánica",
+      "question": "¿Qué combina PCV-VG que lo hace preferido en pabellón?",
+      "options": [
+        "Flujo constante de VCV con presión ilimitada de PCV",
+        "Flujo decelerante y presión limitada de PCV, con ajuste automático de presión para lograr el VT",
+        "Alarmas duales sin ajuste del clínico",
+        "Ciclado por flujo de PSV con presión fija de PCV"
+      ],
+      "correct_index": 1,
+      "hint": "¿Qué ventaja de cada modo puro se rescata?",
+      "explanation_correct": "Mantiene flujo decelerante y presión limitada de PCV, y ajusta la presión respiración a respiración para garantizar el VT (ventaja de VCV).",
+      "explanation_wrong": "No es flujo constante + presión ilimitada. La clave es el flujo decelerante de PCV + ajuste automático de presión para el VT objetivo."
+    },
+    {
+      "id": "vm-12",
+      "topic": "Ventilación Mecánica",
+      "question": "¿Por qué cae la compliance medida con neumoperitoneo laparoscópico, con parénquima sano?",
+      "options": [
+        "El CO2 insuflado difunde al alvéolo y lo rigidiza",
+        "Baja la compliance de pared torácica/abdominal, no la pulmonar",
+        "Siempre causa atelectasia basal irreversible",
+        "Aumenta la resistencia de vía aérea proximal"
+      ],
+      "correct_index": 1,
+      "hint": "El sistema tiene dos resortes en serie: pulmón y pared.",
+      "explanation_correct": "El neumoperitoneo comprime desde afuera y reduce la compliance de pared, no la pulmonar. No sobretratar como patología parenquimatosa.",
+      "explanation_wrong": "El CO2 no rigidiza el alvéolo; el mecanismo dominante es mecánico-extrínseco (compresión de pared), no cambio de resistencia."
+    },
+    {
+      "id": "vm-13",
+      "topic": "Ventilación Mecánica",
+      "question": "EPOC severo con presión positiva residual antes del siguiente ciclo, no programada. ¿Nombre y causa de base?",
+      "options": [
+        "PEEP extrínseca; ajuste incorrecto del ventilador",
+        "Auto-PEEP (PEEPi); tiempo espiratorio insuficiente frente a una constante de tiempo (τ=R×C) prolongada",
+        "Presión meseta residual; fuga del circuito",
+        "Efecto Venturi; alto flujo inspiratorio"
+      ],
+      "correct_index": 1,
+      "hint": "Conéctalo con la constante de tiempo.",
+      "explanation_correct": "Auto-PEEP: el tiempo espiratorio es insuficiente para vaciar el pulmón, típico en obstrucción con τ=R×C prolongada. El aire queda atrapado.",
+      "explanation_wrong": "No es error de programación, fuga ni Venturi: es un fenómeno ligado a τ=R×C, relevante en EPOC/asma."
+    },
+    {
+      "id": "vm-14",
+      "topic": "Ventilación Mecánica",
+      "question": "VE = 6 L/min, VT = 500 mL. Para corregir una PaCO2 elevada, ¿qué se ajusta primero?",
+      "options": [
+        "FiO2",
+        "PEEP",
+        "Volumen minuto (FR×VT)",
+        "Presión meseta"
+      ],
+      "correct_index": 2,
+      "hint": "'CO2 se maneja con ___, O2 con ___'.",
+      "explanation_correct": "La eliminación de CO2 depende del volumen minuto (FR×VT). Se ajusta FR y/o VT dentro de límites protectores.",
+      "explanation_wrong": "FiO2 y PEEP gobiernan la oxigenación, no el CO2. La Pplat es parámetro de seguridad, no una palanca para hipercapnia."
+    },
+    {
+      "id": "vm-15",
+      "topic": "Ventilación Mecánica",
+      "question": "IMPROVE (Futier, NEJM 2013): estrategia protectora global vs no protectora. Resultado:",
+      "options": [
+        "Sin diferencias",
+        "La estrategia protectora redujo complicaciones pulmonares y extrapulmonares mayores",
+        "Aumentó estadía por hipotensión",
+        "Solo mejoró oxigenación, sin impacto clínico"
+      ],
+      "correct_index": 1,
+      "hint": "Va en dirección opuesta a PROVHILO; no las confundas.",
+      "explanation_correct": "La estrategia protectora combinada redujo complicaciones mayores vs. no usar ninguna, apoyando el VT bajo como pilar.",
+      "explanation_wrong": "IMPROVE compara 'protector global' vs 'nada protector' (gana lo protector). PROVHILO compara PEEP alta vs baja (sin diferencia pulmonar)."
+    },
+    {
+      "id": "vm-16",
+      "topic": "Ventilación Mecánica",
+      "question": "¿Qué mide la razón ventilatoria (VR) y qué valor se asocia a peor pronóstico en SDRA?",
+      "options": [
+        "VR=PaO2/FiO2; <150 indica severo",
+        "VR=(VE medido×PaCO2 medido)/(VE predicho×PaCO2 ideal); VR>2 = peor pronóstico",
+        "VR=Pplat/PEEP; >3 indica sobredistensión",
+        "VR=VT/PBW; >10 indica volutrauma"
+      ],
+      "correct_index": 1,
+      "hint": "No confundir con el índice de Kirby (PaO2/FiO2).",
+      "explanation_correct": "VR relaciona ventilación minuto y PaCO2 medidos con sus valores predichos; VR>2 se correlaciona con espacio muerto elevado y peor pronóstico (Sinha 2019).",
+      "explanation_wrong": "PaO2/FiO2 es el índice de Kirby (oxigenación). VR es un índice de eficiencia ventilatoria (CO2), no un cociente de presiones ni volúmenes."
+    },
+    {
+      "id": "vm-17",
+      "topic": "Ventilación Mecánica",
+      "question": "La clasificación de Berlin (2012) define SDRA. ¿Cuál es el umbral temporal y de PaO2/FiO2 (con PEEP≥5) para SDRA leve?",
+      "options": [
+        "Inicio en 1 semana; PaO2/FiO2 200-300",
+        "Inicio en 4 semanas; PaO2/FiO2 <100",
+        "Cualquier momento; PaO2/FiO2 <200",
+        "Inicio en 72 h; PaO2/FiO2 300-400"
+      ],
+      "correct_index": 0,
+      "hint": "SDRA leve/moderado/grave según cortes de 300/200/100.",
+      "explanation_correct": "Berlin: inicio dentro de 1 semana de un insulto conocido, infiltrados bilaterales, edema no explicado por falla cardíaca, y con PEEP≥5: leve 200-300, moderado 100-200, grave <100.",
+      "explanation_wrong": "El corte temporal es 1 semana. Leve corresponde a PaO2/FiO2 entre 200 y 300 con PEEP≥5, no <100 (eso es grave)."
+    },
+    {
+      "id": "vm-18",
+      "topic": "Ventilación Mecánica",
+      "question": "¿Qué es la vasoconstricción pulmonar hipóxica (VPH) y por qué importa en ventilación de un pulmón (OLV)?",
+      "options": [
+        "Vasodilatación del pulmón hipóxico que aumenta el shunt",
+        "Desvía flujo desde el pulmón hipóxico/atelectásico hacia el ventilado, reduciendo el shunt",
+        "Reflejo que broncodilata el pulmón colapsado",
+        "Respuesta que solo ocurre en el pulmón sano"
+      ],
+      "correct_index": 1,
+      "hint": "Es un mecanismo que redistribuye flujo, no ventilación.",
+      "explanation_correct": "La VPH contrae los vasos del pulmón mal oxigenado (colapsado en OLV), desviando flujo al pulmón ventilado y limitando el shunt intrapulmonar. Los volátiles la atenúan de forma dosis-dependiente.",
+      "explanation_wrong": "La VPH es vasoCONSTRICción del pulmón hipóxico (no vasodilatación), y reduce el shunt al desviar flujo hacia el pulmón ventilado."
+    },
+    {
+      "id": "vm-19",
+      "topic": "Ventilación Mecánica",
+      "question": "Durante OLV aparece hipoxemia refractaria. Además de FiO2 100% y verificar posición del tubo, ¿cuál es una maniobra de rescate razonable?",
+      "options": [
+        "Aumentar el VT del pulmón ventilado a 12 mL/kg",
+        "Aplicar CPAP al pulmón no ventilado y/o PEEP al ventilado",
+        "Retirar el bloqueador bronquial de inmediato",
+        "Suspender la VPH con un vasodilatador pulmonar"
+      ],
+      "correct_index": 1,
+      "hint": "Reclutar el pulmón dependiente y oxigenar el no dependiente.",
+      "explanation_correct": "CPAP al pulmón no dependiente (oxigena zonas aún perfundidas) y/o PEEP al dependiente son maniobras clásicas de rescate; también insuflación de O2 apneico o ventilación lobar selectiva (Samara & El Tahan 2024).",
+      "explanation_wrong": "Subir el VT a 12 mL/kg abandona la protección y sobredistiende; la VPH es protectora y no se busca abolirla. La respuesta es CPAP/PEEP y optimizar posición."
+    },
+    {
+      "id": "vm-20",
+      "topic": "Ventilación Mecánica",
+      "question": "¿Diferencia conceptual entre 'aislamiento' y 'separación' pulmonar (Samara & El Tahan 2024)?",
+      "options": [
+        "Son sinónimos exactos",
+        "Aislamiento = protección anatómica completa (evitar contaminación por pus/sangre); separación = colapso quirúrgico para acceso",
+        "Aislamiento se logra solo con bloqueador; separación solo con tubo de doble lumen",
+        "Separación implica siempre ECMO"
+      ],
+      "correct_index": 1,
+      "hint": "Uno protege el pulmón sano; el otro facilita la cirugía.",
+      "explanation_correct": "Aislamiento = blindaje anatómico completo para proteger el pulmón sano de contaminación (pus, sangre, lavado). Separación = colapso del pulmón para acceso quirúrgico. La distinción guía la elección del dispositivo.",
+      "explanation_wrong": "No son sinónimos ni dependen del dispositivo: aislamiento protege de contaminación; separación facilita acceso quirúrgico."
+    },
+    {
+      "id": "vm-21",
+      "topic": "Ventilación Mecánica",
+      "question": "Meta-análisis (Samara & El Tahan 2024): comparado con bloqueadores bronquiales, el tubo de doble lumen (DLT) se asocia a:",
+      "options": [
+        "Mayor tasa de malposición y colapso más lento",
+        "Menor malposición y colapso más rápido, pero más disfonía, odinofagia y lesión de vía aérea",
+        "Menos lesión de vía aérea y colocación más lenta",
+        "Idéntico perfil en todo"
+      ],
+      "correct_index": 1,
+      "hint": "El DLT es más rápido pero más traumático.",
+      "explanation_correct": "El DLT tuvo menor malposición y tiempos de colocación/colapso más cortos, a costa de mayor incidencia de disfonía, odinofagia y lesión de vía aérea frente a los bloqueadores.",
+      "explanation_wrong": "Es al revés: el DLT tiene MENOR malposición y colapso más RÁPIDO, pero MÁS lesión de vía aérea. Los bloqueadores son más lentos pero menos traumáticos."
+    },
+    {
+      "id": "vm-22",
+      "topic": "Ventilación Mecánica",
+      "question": "¿Qué maniobra acelera el colapso del pulmón quirúrgico al iniciar OLV con DLT?",
+      "options": [
+        "Usar aire (no O2) desde el inicio para desnitrogenar lento",
+        "Ventilar con FiO2 100% inicial y clampear el lumen quirúrgico apenas se abre la pleura, o desconectar 2 min",
+        "Mantener PEEP alta en el pulmón operado",
+        "Insuflar CO2 en el lumen operado"
+      ],
+      "correct_index": 1,
+      "hint": "El O2 se reabsorbe rápido; entrampar aire ambiente retrasa el colapso.",
+      "explanation_correct": "FiO2 100% inicial favorece atelectasia por reabsorción; dejar cerrado el lumen operado hasta abrir la pleura evita entrada de aire ambiente, y la desconexión de 2 min acelera el colapso (Samara & El Tahan 2024).",
+      "explanation_wrong": "Usar aire o mantener PEEP en el pulmón operado retrasa el colapso. Lo correcto es O2 100% inicial + clampeo/ desconexión para vaciar ese pulmón."
+    },
+    {
+      "id": "al-01",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "Mecanismo primario de acción de los anestésicos locales:",
+      "options": [
+        "Bloqueo de receptores GABA-A",
+        "Bloqueo de canales de Na+ voltaje-dependientes desde el lado intracelular",
+        "Apertura de canales de K+",
+        "Antagonismo de receptores NMDA"
+      ],
+      "correct_index": 1,
+      "hint": "Actúan sobre la conducción del potencial de acción.",
+      "explanation_correct": "Bloquean canales de Na+ voltaje-dependientes, uniéndose preferentemente al estado abierto/inactivado desde el lado citoplasmático, impidiendo la despolarización y la propagación del impulso.",
+      "explanation_wrong": "No actúan sobre GABA-A ni NMDA. El blanco es el canal de Na+ voltaje-dependiente, accedido desde el interior de la célula."
+    },
+    {
+      "id": "al-02",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "¿Por qué un anestésico local pierde eficacia en tejido infectado/ácido?",
+      "options": [
+        "El pus degrada la molécula",
+        "El pH bajo aumenta la fracción ionizada, reduciendo la forma no ionizada que cruza la membrana",
+        "La infección aumenta la unión a proteínas",
+        "El calor local acelera su metabolismo"
+      ],
+      "correct_index": 1,
+      "hint": "Piensa en pKa, pH y fracción no ionizada.",
+      "explanation_correct": "En medio ácido predomina la forma ionizada (cargada), que no atraviesa la membrana. Solo la fracción no ionizada difunde al interior donde ejerce su efecto; por eso el bloqueo falla en tejido infectado.",
+      "explanation_wrong": "El mecanismo es fisicoquímico (pKa/pH): el pH ácido reduce la fracción no ionizada difusible, no una degradación ni cambio de unión proteica."
+    },
+    {
+      "id": "al-03",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "La potencia de un anestésico local se correlaciona principalmente con:",
+      "options": [
+        "Su pKa",
+        "Su liposolubilidad",
+        "Su unión a proteínas",
+        "Su peso molecular"
+      ],
+      "correct_index": 1,
+      "hint": "Tres propiedades: liposolubilidad, pKa y unión proteica, cada una gobierna algo distinto.",
+      "explanation_correct": "La liposolubilidad determina la potencia. El pKa determina la latencia (inicio) y la unión a proteínas determina la duración de acción.",
+      "explanation_wrong": "El pKa gobierna la latencia y la unión proteica la duración; la potencia se correlaciona con la liposolubilidad."
+    },
+    {
+      "id": "al-04",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "Orden clásico de bloqueo diferencial de fibras nerviosas:",
+      "options": [
+        "Motoras antes que dolor y autonómicas",
+        "Autonómicas/dolor (B, C, Aδ) antes que tacto/presión y motoras (Aα, Aβ)",
+        "Todas se bloquean simultáneamente",
+        "Propriocepción primero, luego dolor"
+      ],
+      "correct_index": 1,
+      "hint": "Las fibras pequeñas y mielinizadas finas caen primero.",
+      "explanation_correct": "Se bloquean primero las fibras autonómicas y del dolor/temperatura (B, C, Aδ) y al final las motoras y de tacto grueso (Aα, Aβ). Por eso hay analgesia antes que bloqueo motor.",
+      "explanation_wrong": "El bloqueo es diferencial: primero autonómicas y dolor, al final motoras. No es simultáneo ni comienza por propriocepción."
+    },
+    {
+      "id": "al-05",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "Dosis máxima aproximada de lidocaína SIN epinefrina y CON epinefrina (adulto):",
+      "options": [
+        "1 y 3 mg/kg",
+        "3 y 7 mg/kg",
+        "7 y 12 mg/kg",
+        "10 y 15 mg/kg"
+      ],
+      "correct_index": 1,
+      "hint": "La epinefrina reduce la absorción sistémica.",
+      "explanation_correct": "Lidocaína ~3 mg/kg sin epinefrina y ~7 mg/kg con epinefrina (por vasoconstricción que enlentece la absorción). Bupivacaína ~2-3 mg/kg. Son valores orientadores, no absolutos.",
+      "explanation_wrong": "Las cifras habituales son 3 (sin epi) y 7 mg/kg (con epi). La epinefrina reduce absorción y sube el techo."
+    },
+    {
+      "id": "al-06",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "Primer signo/síntoma típico de LAST por progresión clásica:",
+      "options": [
+        "Colapso cardiovascular inmediato",
+        "Síntomas neurológicos (parestesias periorales, tinnitus, sabor metálico, agitación) que preceden a convulsiones y luego cardiotoxicidad",
+        "Bradicardia sinusal aislada",
+        "Rash cutáneo"
+      ],
+      "correct_index": 1,
+      "hint": "El SNC suele manifestarse antes que el corazón (salvo bupivacaína IV masiva).",
+      "explanation_correct": "La progresión clásica es neurológica (excitación: parestesias periorales, tinnitus, sabor metálico, agitación → convulsiones → depresión), seguida de cardiotoxicidad. Con bupivacaína IV masiva puede haber colapso CV casi simultáneo.",
+      "explanation_wrong": "El colapso CV inmediato es más propio de bolo IV masivo de bupivacaína. La presentación clásica empieza por síntomas neurológicos prodrómicos."
+    },
+    {
+      "id": "al-07",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "Pilar del tratamiento de LAST junto al manejo de vía aérea/convulsiones:",
+      "options": [
+        "Bicarbonato de sodio en bolo",
+        "Emulsión lipídica intravenosa al 20%",
+        "Flumazenil",
+        "Dosis altas de adrenalina en bolo (>1 mg)"
+      ],
+      "correct_index": 1,
+      "hint": "Recibió la máxima recomendación de la AHA 2023.",
+      "explanation_correct": "La emulsión lipídica IV al 20% es el pilar específico (bolo ~1.5 mL/kg y luego infusión); la AHA 2023 le dio su máxima recomendación. En LAST se usan dosis bajas de adrenalina (≤1 µg/kg) y se evita vasopresina/bloqueadores de canales de calcio.",
+      "explanation_wrong": "No es bicarbonato ni flumazenil. La emulsión lipídica al 20% es el pilar; además se prefieren dosis BAJAS de adrenalina, no bolos altos."
+    },
+    {
+      "id": "al-08",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "Según Schwenk et al. (BJA 2025), ¿qué anestésico local emergió como principal causa reportada de muertes por LAST en años recientes?",
+      "options": [
+        "Bupivacaína",
+        "Ropivacaína",
+        "Lidocaína",
+        "Levobupivacaína"
+      ],
+      "correct_index": 2,
+      "hint": "Sorprendente, ligado a uso liberal fuera de anestesia (ERAS, cosmética, no-anestesiólogos).",
+      "explanation_correct": "Analizando la base FAERS de la FDA (1968-2023), las muertes por bupivacaína disminuyeron tras las advertencias de 2010, pero las por lidocaína se mantuvieron estables, emergiendo como la causa más frecuente (74% de casos publicados), atribuida a uso liberal por no-anestesiólogos e infusiones analgésicas.",
+      "explanation_wrong": "Contraintuitivamente NO es bupivacaína: Schwenk 2025 muestra que la lidocaína emergió como principal causa de muertes reportadas por LAST, por su uso amplio fuera de la anestesia."
+    },
+    {
+      "id": "al-09",
+      "topic": "Anestésicos Locales y LAST",
+      "question": "¿Por qué la bupivacaína es más cardiotóxica que la lidocaína a dosis equipotentes?",
+      "options": [
+        "Mayor pKa",
+        "Se une con más avidez y se disocia lentamente de los canales de Na+ cardíacos ('fast-in, slow-out')",
+        "Es más hidrosoluble",
+        "No cruza la barrera hematoencefálica"
+      ],
+      "correct_index": 1,
+      "hint": "Cinética de unión al canal de Na+ cardíaco.",
+      "explanation_correct": "La bupivacaína entra rápido y sale lento de los canales de Na+ cardíacos ('fast-in, slow-out'), acumulándose durante la sístole y favoreciendo arritmias ventriculares refractarias. La lidocaína se disocia rápido ('fast-in, fast-out').",
+      "explanation_wrong": "No es por pKa ni solubilidad: la clave es la cinética 'fast-in, slow-out' de la bupivacaína en el canal de Na+ cardíaco, que la hace más arritmogénica."
+    },
+    {
+      "id": "hi-01",
+      "topic": "Hipnóticos IV",
+      "question": "Mecanismo principal del propofol a nivel del receptor GABA-A:",
+      "options": [
+        "Aumenta la frecuencia de apertura del canal",
+        "Prolonga la duración de apertura del canal de cloro",
+        "Bloquea el receptor NMDA",
+        "Agonista de receptores alfa-2"
+      ],
+      "correct_index": 1,
+      "hint": "Compara con las benzodiacepinas.",
+      "explanation_correct": "El propofol potencia el GABA-A prolongando la DURACIÓN de apertura del canal de cloro; las benzodiacepinas aumentan la FRECUENCIA de apertura. Distinción clásica de examen.",
+      "explanation_wrong": "Aumentar la frecuencia de apertura es el mecanismo de las benzodiacepinas. El propofol prolonga la duración de apertura del canal."
+    },
+    {
+      "id": "hi-02",
+      "topic": "Hipnóticos IV",
+      "question": "¿Por qué el propofol produce hipotensión marcada en la inducción?",
+      "options": [
+        "Efecto inótropo positivo",
+        "Vasodilatación (arterial y venosa) y atenuación del reflejo barorreceptor",
+        "Bradicardia por bloqueo vagal",
+        "Aumento de resistencia vascular"
+      ],
+      "correct_index": 1,
+      "hint": "Combina caída de precarga/postcarga con reflejo embotado.",
+      "explanation_correct": "El propofol causa vasodilatación arterial y venosa (baja precarga y postcarga) y, de forma característica, atenúa el reflejo barorreceptor, por lo que la taquicardia compensadora es insuficiente y la hipotensión se hace evidente.",
+      "explanation_wrong": "El propofol no es inótropo positivo ni sube la resistencia. La hipotensión resulta de vasodilatación + atenuación del reflejo barorreceptor."
+    },
+    {
+      "id": "hi-03",
+      "topic": "Hipnóticos IV",
+      "question": "El etomidato se prefiere en inestabilidad hemodinámica por su estabilidad cardiovascular, pero su efecto adverso característico es:",
+      "options": [
+        "Hipertermia maligna",
+        "Supresión adrenocortical (inhibe la 11-β-hidroxilasa)",
+        "Liberación masiva de histamina",
+        "Broncoespasmo"
+      ],
+      "correct_index": 1,
+      "hint": "Incluso una dosis única de inducción tiene este efecto.",
+      "explanation_correct": "El etomidato inhibe la 11-β-hidroxilasa, suprimiendo la síntesis de cortisol; incluso una dosis única de inducción produce supresión adrenocortical medible, tema debatido especialmente en sepsis.",
+      "explanation_wrong": "No causa hipertermia maligna ni liberación de histamina. Su efecto característico es la supresión adrenocortical por inhibición de la 11-β-hidroxilasa."
+    },
+    {
+      "id": "hi-04",
+      "topic": "Hipnóticos IV",
+      "question": "La ketamina produce 'anestesia disociativa'. Su mecanismo principal es:",
+      "options": [
+        "Agonismo GABA-A",
+        "Antagonismo no competitivo del receptor NMDA",
+        "Agonismo opioide mu puro",
+        "Bloqueo de canales de Na+"
+      ],
+      "correct_index": 1,
+      "hint": "Actúa sobre el glutamato.",
+      "explanation_correct": "La ketamina es antagonista no competitivo del receptor NMDA (glutamato), produciendo disociación tálamo-cortical, analgesia y amnesia, con preservación relativa del drive respiratorio y de reflejos de vía aérea.",
+      "explanation_wrong": "No es GABAérgica ni opioide pura. Su mecanismo central es el antagonismo no competitivo del receptor NMDA."
+    },
+    {
+      "id": "hi-05",
+      "topic": "Hipnóticos IV",
+      "question": "¿Por qué la ketamina mantiene o eleva la presión arterial, útil en shock?",
+      "options": [
+        "Vasodilatación directa",
+        "Estimulación simpática central con liberación de catecolaminas",
+        "Bradicardia refleja",
+        "Bloqueo alfa-adrenérgico"
+      ],
+      "correct_index": 1,
+      "hint": "Efecto indirecto sobre el tono simpático.",
+      "explanation_correct": "La ketamina estimula el sistema simpático central y libera catecolaminas, elevando FC, PA y gasto cardíaco. Ojo: en depleción catecolamínica (shock prolongado) puede predominar su efecto inótropo negativo directo y causar hipotensión.",
+      "explanation_wrong": "La ketamina no vasodilata ni bloquea alfa; su efecto presor es por estimulación simpática/liberación de catecolaminas. En reservas agotadas puede fallar este efecto."
+    },
+    {
+      "id": "hi-06",
+      "topic": "Hipnóticos IV",
+      "question": "La dexmedetomidina produce sedación con mínima depresión respiratoria por su mecanismo:",
+      "options": [
+        "Agonismo GABA-A",
+        "Agonismo selectivo de receptores alfa-2 adrenérgicos (locus coeruleus)",
+        "Antagonismo NMDA",
+        "Agonismo dopaminérgico"
+      ],
+      "correct_index": 1,
+      "hint": "Sedación que asemeja el sueño no-REM.",
+      "explanation_correct": "Es agonista alfa-2 selectivo (locus coeruleus), produciendo sedación tipo sueño natural, ansiólisis y analgesia con escasa depresión respiratoria; efectos adversos: bradicardia e hipotensión (y a veces hipertensión transitoria con bolo rápido).",
+      "explanation_wrong": "No es GABAérgica ni antagonista NMDA. Es agonista alfa-2; de ahí la sedación 'cooperativa' con poca depresión respiratoria, a costa de bradicardia/hipotensión."
+    },
+    {
+      "id": "hi-07",
+      "topic": "Hipnóticos IV",
+      "question": "El fenómeno de que el propofol tenga una recuperación rápida incluso tras infusión se explica por:",
+      "options": [
+        "Metabolismo pulmonar exclusivo",
+        "Contexto-sensible half-time relativamente corto por redistribución y alto aclaramiento",
+        "Eliminación renal rápida",
+        "Ausencia de metabolitos"
+      ],
+      "correct_index": 1,
+      "hint": "Piensa en redistribución y aclaramiento hepático/extrahepático elevado.",
+      "explanation_correct": "El propofol tiene un aclaramiento elevado (incluso extrahepático) y redistribución rápida, manteniendo un contexto-sensible half-time relativamente corto, lo que permite despertar predecible tras TIVA prolongada.",
+      "explanation_wrong": "No se metaboliza exclusivamente en pulmón ni se elimina por vía renal como fármaco activo. La clave es su alto aclaramiento y redistribución (CSHT corto)."
+    },
+    {
+      "id": "hi-08",
+      "topic": "Hipnóticos IV",
+      "question": "Signo de alarma del síndrome por infusión de propofol (PRIS):",
+      "options": [
+        "Hipertensión aislada",
+        "Acidosis metabólica, rabdomiólisis, falla cardíaca e hiperlipidemia, típicamente con infusiones altas y prolongadas",
+        "Hipertermia maligna",
+        "Íleo paralítico aislado"
+      ],
+      "correct_index": 1,
+      "hint": "Cuadro raro pero letal, dosis y tiempo dependientes.",
+      "explanation_correct": "PRIS: acidosis metabólica de causa poco clara, rabdomiólisis/hiperkalemia, falla cardíaca, hipertrigliceridemia y colapso, asociado a infusiones altas (>4 mg/kg/h) y prolongadas (>48 h), sobre todo en críticos y niños.",
+      "explanation_wrong": "No es hipertensión aislada ni hipertermia maligna. PRIS combina acidosis metabólica, rabdomiólisis, falla cardíaca e hiperlipidemia con infusiones altas/prolongadas."
+    },
+    {
+      "id": "hi-09",
+      "topic": "Hipnóticos IV",
+      "question": "Ventaja del midazolam sobre otras benzodiacepinas para uso perioperatorio:",
+      "options": [
+        "No tiene metabolitos activos jamás",
+        "Es hidrosoluble en la ampolla pero lipofílico a pH fisiológico, con inicio rápido y vida media corta",
+        "Carece de efecto amnésico",
+        "Revierte sin flumazenil"
+      ],
+      "correct_index": 1,
+      "hint": "Su anillo imidazol cambia de conformación con el pH.",
+      "explanation_correct": "El midazolam es hidrosoluble en solución ácida (indoloro, sin propilenglicol) pero su anillo imidazol se cierra a pH fisiológico volviéndolo lipofílico, con inicio rápido y vida media de eliminación corta (~2-4 h), ideal perioperatorio.",
+      "explanation_wrong": "Sí produce amnesia (anterógrada, marcada) y se revierte con flumazenil. Su ventaja es la solubilidad pH-dependiente con inicio rápido y duración corta."
+    },
+    {
+      "id": "hi-10",
+      "topic": "Hipnóticos IV",
+      "question": "El flumazenil revierte benzodiacepinas pero su principal riesgo clínico es:",
+      "options": [
+        "Depresión respiratoria prolongada",
+        "Resedación por vida media corta, y convulsiones en pacientes dependientes o con epilepsia",
+        "Hipertermia maligna",
+        "Bloqueo neuromuscular residual"
+      ],
+      "correct_index": 1,
+      "hint": "Dura menos que aquello que revierte.",
+      "explanation_correct": "El flumazenil tiene vida media corta (~1 h), por lo que puede haber RESEDACIÓN cuando revierte benzodiacepinas de acción más larga; además puede precipitar convulsiones en dependientes crónicos o en co-ingesta con proconvulsivantes.",
+      "explanation_wrong": "No causa hipertermia maligna ni bloqueo neuromuscular. Su riesgo clave es la resedación (vida media corta) y convulsiones en dependientes."
+    },
+    {
+      "id": "op-01",
+      "topic": "Opioides",
+      "question": "¿Por qué el remifentanilo tiene un contexto-sensible half-time casi constante, independiente de la duración de infusión?",
+      "options": [
+        "Se elimina por vía renal",
+        "Es hidrolizado por esterasas plasmáticas/tisulares inespecíficas, no depende de metabolismo hepático",
+        "Se une poco a proteínas",
+        "No se redistribuye"
+      ],
+      "correct_index": 1,
+      "hint": "El metabolismo es la clave, no la redistribución.",
+      "explanation_correct": "El remifentanilo se hidroliza por esterasas plasmáticas y tisulares inespecíficas, con aclaramiento independiente de hígado/riñón; su CSHT permanece ~3-5 min aún tras infusiones prolongadas, permitiendo despertar predecible.",
+      "explanation_wrong": "No se elimina por vía renal ni depende de baja unión proteica. La clave es la hidrólisis por esterasas inespecíficas, que da un CSHT plano."
+    },
+    {
+      "id": "op-02",
+      "topic": "Opioides",
+      "question": "Contraste fentanilo vs remifentanilo en metabolismo:",
+      "options": [
+        "Ambos por esterasas",
+        "Fentanilo por CYP3A4 hepático (CSHT creciente con la infusión); remifentanilo por esterasas (CSHT plano)",
+        "Ambos por CYP3A4",
+        "Fentanilo por esterasas; remifentanilo hepático"
+      ],
+      "correct_index": 1,
+      "hint": "Uno se acumula con el tiempo, el otro no.",
+      "explanation_correct": "El fentanilo se metaboliza por CYP3A4 hepático y su CSHT aumenta con la duración de la infusión (se acumula en tejidos). El remifentanilo, por esterasas, mantiene CSHT constante.",
+      "explanation_wrong": "No comparten vía: fentanilo es hepático (CYP3A4, CSHT creciente) y remifentanilo es por esterasas (CSHT plano)."
+    },
+    {
+      "id": "op-03",
+      "topic": "Opioides",
+      "question": "La hiperalgesia inducida por opioides (OIH) se caracteriza por:",
+      "options": [
+        "Menor sensibilidad al dolor con el uso crónico",
+        "Aumento paradójico de la sensibilidad al dolor por exposición a opioides, distinto de la tolerancia",
+        "Alergia cutánea a opioides",
+        "Depresión respiratoria tardía"
+      ],
+      "correct_index": 1,
+      "hint": "No es lo mismo que tolerancia.",
+      "explanation_correct": "La OIH es una sensibilización nociceptiva paradójica: el opioide aumenta la percepción del dolor. Se distingue de la tolerancia (necesidad de más dosis para el mismo efecto); el remifentanilo a dosis altas es un desencadenante típico.",
+      "explanation_wrong": "OIH es AUMENTO de la sensibilidad al dolor (no menor), y es distinta de la tolerancia. No es alergia ni depresión respiratoria."
+    },
+    {
+      "id": "op-04",
+      "topic": "Opioides",
+      "question": "La rigidez torácica ('tórax leñoso') por opioides se asocia especialmente a:",
+      "options": [
+        "Dosis bajas de morfina",
+        "Bolos rápidos de opioides potentes (fentanilo/remifentanilo)",
+        "Uso de naloxona",
+        "Infusión lenta de tramadol"
+      ],
+      "correct_index": 1,
+      "hint": "Depende de potencia y velocidad de administración.",
+      "explanation_correct": "La rigidez de pared torácica y glótica ocurre con bolos rápidos de opioides potentes (fentanilo, remifentanilo, sufentanilo), pudiendo dificultar la ventilación; se maneja con bloqueo neuromuscular y/o naloxona.",
+      "explanation_wrong": "No es por morfina a dosis baja ni por naloxona. Se asocia a bolos rápidos de opioides potentes."
+    },
+    {
+      "id": "op-05",
+      "topic": "Opioides",
+      "question": "La morfina tiene un metabolito activo relevante que se acumula en insuficiencia renal:",
+      "options": [
+        "Normeperidina",
+        "Morfina-6-glucurónido (M6G)",
+        "Noropioide",
+        "Remifentanil-ácido inactivo"
+      ],
+      "correct_index": 1,
+      "hint": "Un glucurónido con potente actividad opioide.",
+      "explanation_correct": "La morfina-6-glucurónido (M6G) es un metabolito activo, más potente que la morfina, de eliminación renal; se acumula en insuficiencia renal y puede prolongar la sedación y la depresión respiratoria.",
+      "explanation_wrong": "La normeperidina es metabolito de la meperidina (proconvulsivante). En la morfina, el metabolito activo que se acumula en falla renal es la M6G."
+    },
+    {
+      "id": "op-06",
+      "topic": "Opioides",
+      "question": "La meperidina (petidina) es problemática por acumulación de:",
+      "options": [
+        "M6G",
+        "Normeperidina, metabolito proconvulsivante (riesgo de temblores y convulsiones)",
+        "Morfina-3-glucurónido inactivo",
+        "Remifentanil ácido"
+      ],
+      "correct_index": 1,
+      "hint": "Neurotoxicidad por metabolito, sobre todo en falla renal.",
+      "explanation_correct": "La normeperidina es un metabolito neurotóxico/proconvulsivante que se acumula (falla renal, dosis repetidas), causando temblores, mioclonías y convulsiones. Además la meperidina interactúa con IMAO (síndrome serotoninérgico).",
+      "explanation_wrong": "La M6G corresponde a la morfina. El problema de la meperidina es la normeperidina proconvulsivante, y su interacción con IMAO."
+    },
+    {
+      "id": "op-07",
+      "topic": "Opioides",
+      "question": "La metadona, además de agonista mu, tiene una propiedad que ayuda en dolor y OIH:",
+      "options": [
+        "Antagonismo NMDA y bloqueo de recaptación de monoaminas",
+        "Agonismo GABA",
+        "Bloqueo de canales de Ca2+ exclusivamente",
+        "Vida media muy corta"
+      ],
+      "correct_index": 0,
+      "hint": "Explica su utilidad en dolor neuropático y su riesgo de QT.",
+      "explanation_correct": "La metadona es agonista mu y además antagonista NMDA e inhibidor de recaptación de serotonina/noradrenalina, útil en dolor neuropático y OIH. Riesgos: vida media larga y variable (acumulación) y prolongación del QT (torsades).",
+      "explanation_wrong": "La metadona no es agonista GABA ni de vida media corta. Su valor extra viene del antagonismo NMDA (y recaptación de monoaminas); ojo con QT largo."
+    },
+    {
+      "id": "op-08",
+      "topic": "Opioides",
+      "question": "Al usar naloxona para revertir depresión respiratoria por opioide de acción prolongada, el riesgo principal es:",
+      "options": [
+        "Hipertermia maligna",
+        "Renarcotización, porque la naloxona dura menos que muchos opioides",
+        "Bloqueo neuromuscular",
+        "Broncoespasmo por histamina"
+      ],
+      "correct_index": 1,
+      "hint": "Vida media corta del antagonista.",
+      "explanation_correct": "La naloxona tiene vida media corta (~30-60 min); al revertir opioides de acción más larga puede haber RENARCOTIZACIÓN (recurrencia de la depresión respiratoria), requiriendo dosis repetidas o infusión. Además puede precipitar dolor agudo y edema pulmonar.",
+      "explanation_wrong": "No causa hipertermia maligna ni bloqueo neuromuscular. El riesgo clave es la renarcotización por su vida media corta frente a opioides largos."
+    },
+    {
+      "id": "bn-01",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "La succinilcolina es un bloqueador despolarizante. Su mecanismo produce:",
+      "options": [
+        "Bloqueo competitivo del receptor nicotínico",
+        "Despolarización sostenida de la placa motora (fasciculaciones y luego bloqueo)",
+        "Inhibición de la acetilcolinesterasa",
+        "Bloqueo de canales de Ca2+ presinápticos"
+      ],
+      "correct_index": 1,
+      "hint": "Agonista que no se hidroliza rápido en la placa.",
+      "explanation_correct": "La succinilcolina agonista los receptores nicotínicos produciendo despolarización sostenida: fasciculaciones iniciales y luego bloqueo por inexcitabilidad (fase I). Inicio rápido (~45-60 s) y duración corta (~5-10 min) por hidrólisis por butirilcolinesterasa plasmática.",
+      "explanation_wrong": "No es bloqueo competitivo (eso son los no despolarizantes) ni inhibe la acetilcolinesterasa. Es despolarización sostenida por agonismo del receptor nicotínico."
+    },
+    {
+      "id": "bn-02",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "Contraindicación clásica de la succinilcolina por riesgo de hiperkalemia grave:",
+      "options": [
+        "Hipertensión esencial",
+        "Quemaduras extensas, lesión medular/denervación, rabdomiólisis (proliferación de receptores extraunional)",
+        "Diabetes controlada",
+        "Obesidad"
+      ],
+      "correct_index": 1,
+      "hint": "Regulación al alza de receptores nicotínicos extraunionales.",
+      "explanation_correct": "En quemados (tras ~24-48 h), lesión medular/denervación, distrofias e inmovilización prolongada hay proliferación de receptores nicotínicos extraunionales, y la succinilcolina puede liberar potasio masivamente causando paro por hiperkalemia. También desencadena hipertermia maligna.",
+      "explanation_wrong": "No se contraindica por HTA, diabetes u obesidad per se. El riesgo grave es hiperkalemia por receptores extraunionales (quemados, denervación, rabdomiólisis) y ser gatillante de HM."
+    },
+    {
+      "id": "bn-03",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "Paciente con bloqueo prolongado tras succinilcolina por déficit de butirilcolinesterasa (colinesterasa plasmática atípica). ¿Qué prueba lo caracteriza?",
+      "options": [
+        "Test de sudor",
+        "Número de dibucaína bajo",
+        "Curva de flujo-volumen",
+        "Nivel de CK"
+      ],
+      "correct_index": 1,
+      "hint": "Un inhibidor discrimina la enzima normal de la atípica.",
+      "explanation_correct": "El número de dibucaína mide el porcentaje de inhibición de la enzima por dibucaína: normal ~80, heterocigoto ~40-60, homocigoto atípico ~20. Un número bajo indica enzima atípica y explica el bloqueo prolongado.",
+      "explanation_wrong": "No se diagnostica con test de sudor ni espirometría. El número de dibucaína bajo identifica la butirilcolinesterasa atípica."
+    },
+    {
+      "id": "bn-04",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "El rocuronio es un no despolarizante aminoesteroideo. ¿Por qué se usa en secuencia rápida (RSI)?",
+      "options": [
+        "Por su duración ultracorta",
+        "Porque a dosis alta (1.2 mg/kg) logra condiciones de intubación en ~60 s, comparable a succinilcolina, y es reversible con sugammadex",
+        "Porque libera histamina",
+        "Porque se metaboliza por esterasas"
+      ],
+      "correct_index": 1,
+      "hint": "Dosis alta acorta la latencia.",
+      "explanation_correct": "A 1.2 mg/kg el rocuronio alcanza condiciones de intubación en ~60 s (alternativa a succinilcolina en RSI), con la ventaja de reversión inmediata por sugammadex, útil en escenarios de 'no intubo, no oxigeno'.",
+      "explanation_wrong": "El rocuronio no es de duración ultracorta ni se metaboliza por esterasas, y libera poca histamina. La razón para RSI es la dosis alta (1.2 mg/kg) con reversión por sugammadex."
+    },
+    {
+      "id": "bn-05",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "El sugammadex revierte el bloqueo por rocuronio/vecuronio mediante:",
+      "options": [
+        "Inhibición de acetilcolinesterasa",
+        "Encapsulación (quelación) física de la molécula de aminoesteroide en su núcleo de ciclodextrina",
+        "Agonismo del receptor nicotínico",
+        "Aumento de liberación de acetilcolina"
+      ],
+      "correct_index": 1,
+      "hint": "Mecanismo físico, no enzimático.",
+      "explanation_correct": "El sugammadex es una γ-ciclodextrina modificada que encapsula físicamente al rocuronio/vecuronio en plasma, creando un gradiente que retira el fármaco de la placa motora. Revierte incluso bloqueos profundos, algo imposible para la neostigmina.",
+      "explanation_wrong": "No inhibe acetilcolinesterasa (eso es la neostigmina) ni actúa sobre el receptor. Encapsula físicamente el aminoesteroide."
+    },
+    {
+      "id": "bn-06",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "Diferencia clave entre sugammadex y neostigmina:",
+      "options": [
+        "La neostigmina revierte bloqueo profundo; el sugammadex no",
+        "El sugammadex revierte cualquier profundidad de bloqueo por rocuronio/vecuronio; la neostigmina solo funciona con recuperación parcial (TOF ≥2)",
+        "Ambos revierten atracurio",
+        "La neostigmina no requiere anticolinérgico"
+      ],
+      "correct_index": 1,
+      "hint": "Uno tiene 'techo', el otro no.",
+      "explanation_correct": "La neostigmina inhibe la acetilcolinesterasa (aumenta ACh) pero tiene efecto techo: solo revierte bloqueos superficiales (idealmente con ≥2 respuestas al TOF) y requiere anticolinérgico (atropina/glicopirrolato). El sugammadex revierte cualquier profundidad de bloqueo aminoesteroideo.",
+      "explanation_wrong": "La neostigmina NO revierte bloqueo profundo (tiene techo) y sí requiere anticolinérgico. Ninguno revierte atracurio con sugammadex. El sugammadex revierte cualquier profundidad de rocuronio/vecuronio."
+    },
+    {
+      "id": "bn-07",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "¿Qué monitoriza el Tren de Cuatro (TOF) y qué implica un TOF-ratio <0.9 al final?",
+      "options": [
+        "Profundidad hipnótica; <0.9 = despierto",
+        "Bloqueo neuromuscular; <0.9 indica bloqueo residual con riesgo de complicaciones respiratorias",
+        "Nivel de dolor; <0.9 = analgesia adecuada",
+        "Gasto cardíaco; <0.9 = shock"
+      ],
+      "correct_index": 1,
+      "hint": "Estándar para descartar curarización residual.",
+      "explanation_correct": "El TOF evalúa bloqueo neuromuscular mediante 4 estímulos; un TOF-ratio (T4/T1) <0.9 indica bloqueo residual, asociado a debilidad faríngea, aspiración e insuficiencia respiratoria. El objetivo de extubación segura es TOF-ratio ≥0.9.",
+      "explanation_wrong": "El TOF no mide hipnosis, dolor ni gasto cardíaco. Un TOF-ratio <0.9 significa bloqueo neuromuscular RESIDUAL, con riesgo respiratorio."
+    },
+    {
+      "id": "bn-08",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "¿Qué evalúa el Post-Tetanic Count (PTC) y cuándo se usa?",
+      "options": [
+        "Bloqueo superficial cuando el TOF ya tiene 4 respuestas",
+        "Bloqueo profundo cuando el TOF no da respuestas: cuantifica cuán intenso es el bloqueo",
+        "Nivel de sedación",
+        "Función renal"
+      ],
+      "correct_index": 1,
+      "hint": "Se usa cuando el TOF está en cero.",
+      "explanation_correct": "Cuando el bloqueo es tan profundo que el TOF no genera respuestas, el PTC (respuestas tras estímulo tetánico) cuantifica su intensidad; PTC bajo = bloqueo muy profundo. Guía, por ejemplo, cirugías que requieren relajación intensa.",
+      "explanation_wrong": "El PTC se usa justamente cuando el TOF es cero (bloqueo profundo), no en bloqueo superficial. No mide sedación ni función renal."
+    },
+    {
+      "id": "bn-09",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "El atracurio y cisatracurio tienen una ventaja metabólica única:",
+      "options": [
+        "Eliminación renal exclusiva",
+        "Degradación de Hofmann (no enzimática, dependiente de pH/temperatura) independiente de hígado y riñón",
+        "Hidrólisis por butirilcolinesterasa",
+        "Reversión por sugammadex"
+      ],
+      "correct_index": 1,
+      "hint": "Útil en falla hepática y renal.",
+      "explanation_correct": "Se degradan por eliminación de Hofmann (proceso no enzimático espontáneo dependiente de pH y temperatura), independiente de función hepática/renal, ideal en falla multiorgánica. El cisatracurio libera menos histamina y menos laudanosina que el atracurio.",
+      "explanation_wrong": "No dependen de riñón, butirilcolinesterasa ni sugammadex. Su ventaja es la eliminación de Hofmann, independiente de hígado y riñón."
+    },
+    {
+      "id": "bn-10",
+      "topic": "Bloqueadores Neuromusculares",
+      "question": "La dosis efectiva ED95 de un bloqueador neuromuscular se define como:",
+      "options": [
+        "Dosis letal en 95% de casos",
+        "Dosis que produce 95% de depresión de la respuesta de contracción (twitch) en la población",
+        "Dosis máxima segura",
+        "Dosis de reversión"
+      ],
+      "correct_index": 1,
+      "hint": "Es un parámetro de potencia farmacodinámica.",
+      "explanation_correct": "La ED95 es la dosis que deprime en 95% la respuesta contráctil única; se suele intubar con 2-3 × ED95 para acelerar el inicio. Es una medida de potencia, no de toxicidad.",
+      "explanation_wrong": "ED95 no es dosis letal ni de reversión: es la dosis que logra 95% de depresión del twitch, medida de potencia farmacodinámica."
+    },
+    {
+      "id": "av-01",
+      "topic": "Anestésicos Volátiles",
+      "question": "La CAM (concentración alveolar mínima) se define como:",
+      "options": [
+        "La concentración que produce amnesia en 50%",
+        "La concentración alveolar que impide el movimiento ante estímulo quirúrgico en 50% de los pacientes",
+        "La concentración máxima tolerable",
+        "La que produce burst suppression"
+      ],
+      "correct_index": 1,
+      "hint": "Es un índice de potencia estandarizado.",
+      "explanation_correct": "La CAM es la concentración alveolar que impide el movimiento a la incisión en el 50% de los pacientes (1 atm); es el índice estándar de potencia. CAM-awake (~0.3-0.4 CAM) se relaciona con recuperación de consciencia; CAM-BAR con respuesta adrenérgica.",
+      "explanation_wrong": "La CAM se refiere a inmovilidad al estímulo quirúrgico en el 50% (no amnesia ni dosis máxima). Es índice de potencia."
+    },
+    {
+      "id": "av-02",
+      "topic": "Anestésicos Volátiles",
+      "question": "Factores que AUMENTAN la CAM (mayor requerimiento):",
+      "options": [
+        "Edad avanzada, hipotermia, embarazo",
+        "Hipertermia, cronismo alcohólico, hipernatremia, edad joven (lactantes)",
+        "Opioides, hipotensión",
+        "Sepsis y anemia"
+      ],
+      "correct_index": 1,
+      "hint": "Piensa en qué eleva el requerimiento anestésico.",
+      "explanation_correct": "Aumentan la CAM: hipertermia, consumo crónico de alcohol, hipernatremia, fármacos que suben catecolaminas y la edad temprana (pico en lactantes ~6 meses). La disminuyen: edad avanzada, hipotermia, embarazo, opioides, alfa-2 agonistas, litio, hiponatremia.",
+      "explanation_wrong": "La edad avanzada, hipotermia y embarazo DISMINUYEN la CAM. La aumentan la hipertermia, el alcoholismo crónico, la hipernatremia y la edad joven."
+    },
+    {
+      "id": "av-03",
+      "topic": "Anestésicos Volátiles",
+      "question": "La velocidad de inducción con un volátil es más rápida cuando el coeficiente de partición sangre/gas es:",
+      "options": [
+        "Alto",
+        "Bajo (menos soluble en sangre → equilibra más rápido la presión parcial alveolar)",
+        "Igual a 1",
+        "Irrelevante"
+      ],
+      "correct_index": 1,
+      "hint": "Menos soluble en sangre = subida alveolar más rápida.",
+      "explanation_correct": "Un coeficiente sangre/gas BAJO (desflurano 0.42, sevoflurano 0.65) significa menor solubilidad sanguínea, por lo que la presión parcial alveolar (y cerebral) sube rápido → inducción/recuperación veloz. El isoflurano (1.4) es más lento.",
+      "explanation_wrong": "Es al revés: un coeficiente ALTO (más soluble) enlentece la inducción. Los agentes rápidos (desflurano, sevoflurano) tienen coeficiente BAJO."
+    },
+    {
+      "id": "av-04",
+      "topic": "Anestésicos Volátiles",
+      "question": "El desflurano tiene un inconveniente al aumentar bruscamente su concentración:",
+      "options": [
+        "Nefrotoxicidad por fluoruro",
+        "Estimulación simpática (taquicardia e hipertensión transitorias) y es irritante de vía aérea",
+        "Hepatitis fulminante inmediata",
+        "Hipertermia maligna garantizada"
+      ],
+      "correct_index": 1,
+      "hint": "Ligado a su pungencia y a aumentos rápidos de concentración.",
+      "explanation_correct": "El desflurano es pungente/irritante (no apto para inducción inhalatoria) y los aumentos bruscos de concentración provocan una descarga simpática con taquicardia e hipertensión transitorias. Ventaja: recuperación muy rápida por baja solubilidad.",
+      "explanation_wrong": "No causa nefrotoxicidad por fluoruro (eso se asoció históricamente a metoxiflurano/enflurano). Su problema es la irritación de vía aérea y la descarga simpática con aumentos rápidos."
+    },
+    {
+      "id": "av-05",
+      "topic": "Anestésicos Volátiles",
+      "question": "El sevoflurano puede generar 'compuesto A' en el circuito. ¿Con qué se asocia?",
+      "options": [
+        "Flujos altos de gas fresco",
+        "Degradación por cal sodada, favorecida por flujos bajos y absorbente seco/caliente",
+        "Uso de óxido nitroso",
+        "Presencia de humedad"
+      ],
+      "correct_index": 1,
+      "hint": "Interacción con el absorbente de CO2 a bajo flujo.",
+      "explanation_correct": "El compuesto A resulta de la degradación del sevoflurano por bases fuertes de la cal sodada, favorecida por flujos bajos, absorbente desecado y temperatura alta; es nefrotóxico en modelos animales, motivo histórico de recomendar flujos mínimos ≥1-2 L/min con sevoflurano.",
+      "explanation_wrong": "Se forma más con flujos BAJOS y absorbente seco/caliente, no con flujos altos ni por N2O/humedad. Es la interacción con la cal sodada."
+    },
+    {
+      "id": "av-06",
+      "topic": "Anestésicos Volátiles",
+      "question": "El óxido nitroso (N2O) tiene un efecto característico en cavidades con gas por su baja solubilidad relativa:",
+      "options": [
+        "No difunde a cavidades",
+        "Difunde a espacios cerrados más rápido de lo que sale el nitrógeno, expandiéndolos (neumotórax, asa intestinal, oído medio)",
+        "Se disuelve en grasa exclusivamente",
+        "Colapsa las cavidades"
+      ],
+      "correct_index": 1,
+      "hint": "34 veces más soluble que el nitrógeno.",
+      "explanation_correct": "El N2O es ~34 veces más soluble que el nitrógeno, por lo que entra a cavidades aéreas cerradas más rápido de lo que el N2 sale, expandiéndolas: contraindicado o precaución en neumotórax, obstrucción intestinal, cirugía de oído medio, embolia aérea y neumocefalia.",
+      "explanation_wrong": "El N2O sí difunde y EXPANDE cavidades (no las colapsa) por su mayor solubilidad frente al nitrógeno. De ahí las contraindicaciones en espacios aéreos cerrados."
+    },
+    {
+      "id": "av-07",
+      "topic": "Anestésicos Volátiles",
+      "question": "El fenómeno de 'segundo gas' y la 'hipoxia por difusión' del N2O se explican por:",
+      "options": [
+        "Su alta potencia",
+        "Que se administra/elimina en grandes volúmenes: acelera la captación de otro gas y, al suspenderlo, diluye el O2 alveolar al salir en masa",
+        "Su metabolismo hepático",
+        "Su unión a hemoglobina"
+      ],
+      "correct_index": 1,
+      "hint": "Volúmenes grandes de gas moviéndose rápido.",
+      "explanation_correct": "Como se usa en altas concentraciones, la rápida captación de N2O concentra el gas acompañante (efecto de segundo gas). Al finalizar, el N2O sale masivamente al alvéolo diluyendo el O2 (hipoxia por difusión); por eso se da O2 100% varios minutos al suspenderlo.",
+      "explanation_wrong": "No es por potencia, metabolismo ni unión a Hb: ambos fenómenos derivan del gran volumen de N2O que se mueve rápido entrando y saliendo del alvéolo."
+    },
+    {
+      "id": "av-08",
+      "topic": "Anestésicos Volátiles",
+      "question": "Los anestésicos volátiles atenúan la vasoconstricción pulmonar hipóxica (VPH). Implicación en OLV:",
+      "options": [
+        "Mejoran la oxigenación al aumentar el shunt",
+        "Pueden empeorar la oxigenación durante OLV al inhibir la VPH de forma dosis-dependiente",
+        "No tienen efecto sobre la VPH",
+        "Aumentan la VPH"
+      ],
+      "correct_index": 1,
+      "hint": "Menos VPH = más shunt.",
+      "explanation_correct": "Los volátiles inhiben la VPH de forma dosis-dependiente, lo que puede aumentar el shunt y empeorar la oxigenación en OLV; a <1 CAM el efecto es modesto y sevoflurano/desflurano se toleran bien, pero es un argumento para TIVA en casos con oxigenación límite.",
+      "explanation_wrong": "Los volátiles INHIBEN la VPH (no la aumentan ni son neutros), lo que puede empeorar la oxigenación en OLV por mayor shunt."
+    },
+    {
+      "id": "av-09",
+      "topic": "Anestésicos Volátiles",
+      "question": "Todos los volátiles halogenados son gatillantes de hipertermia maligna EXCEPTO conceptualmente:",
+      "options": [
+        "Sevoflurano",
+        "Ninguno: todos los halogenados (y la succinilcolina) son gatillantes; el óxido nitroso NO lo es",
+        "Desflurano",
+        "Isoflurano"
+      ],
+      "correct_index": 1,
+      "hint": "Distingue halogenados del N2O.",
+      "explanation_correct": "Todos los volátiles halogenados (sevo, des, iso, halotano) y la succinilcolina son gatillantes de HM. El óxido nitroso NO es gatillante. En susceptibles se usa TIVA con máquina purgada/filtros.",
+      "explanation_wrong": "Todos los halogenados listados SON gatillantes. El único agente inhalatorio no gatillante es el óxido nitroso (no halogenado)."
+    },
+    {
+      "id": "va-01",
+      "topic": "Vasopresores e Inótropos",
+      "question": "La fenilefrina es un agonista alfa-1 puro. Efecto hemodinámico típico:",
+      "options": [
+        "Taquicardia e inotropismo",
+        "Vasoconstricción con aumento de PA y bradicardia refleja; sin efecto inótropo directo",
+        "Vasodilatación",
+        "Broncodilatación"
+      ],
+      "correct_index": 1,
+      "hint": "Alfa-1 puro, sin beta.",
+      "explanation_correct": "La fenilefrina eleva la PA por vasoconstricción alfa-1; el aumento de postcarga activa el barorreflejo produciendo bradicardia refleja. Útil cuando se busca subir PA sin taquicardia (p.ej., estenosis aórtica, taquicardia).",
+      "explanation_wrong": "No produce taquicardia ni inotropismo (no tiene efecto beta). Es vasoconstrictor alfa-1 con bradicardia refleja."
+    },
+    {
+      "id": "va-02",
+      "topic": "Vasopresores e Inótropos",
+      "question": "Paradigma actual en cesárea electiva bajo raquídea: vasopresor de primera línea para profilaxis/tratamiento de hipotensión:",
+      "options": [
+        "Efedrina",
+        "Fenilefrina (o noradrenalina), por mejor perfil de pH fetal frente a efedrina",
+        "Dopamina",
+        "Adrenalina"
+      ],
+      "correct_index": 1,
+      "hint": "Cambio basado en evidencia sobre equilibrio ácido-base fetal.",
+      "explanation_correct": "La fenilefrina (y crecientemente noradrenalina) es de primera línea: mantiene mejor el pH y base excess fetal que la efedrina, que por su efecto beta cruza la placenta y aumenta el metabolismo fetal generando acidosis. Es un cambio de paradigma frente a la vieja preferencia por efedrina.",
+      "explanation_wrong": "La efedrina dejó de ser primera línea en cesárea electiva por peor pH fetal. Se prefiere fenilefrina/noradrenalina."
+    },
+    {
+      "id": "va-03",
+      "topic": "Vasopresores e Inótropos",
+      "question": "La efedrina actúa principalmente por un mecanismo:",
+      "options": [
+        "Agonista alfa-1 puro",
+        "Indirecto: libera noradrenalina endógena (más efecto directo alfa/beta), con taquifilaxia",
+        "Agonista beta-2 selectivo",
+        "Antagonista alfa"
+      ],
+      "correct_index": 1,
+      "hint": "Depende de reservas de catecolaminas.",
+      "explanation_correct": "La efedrina es simpaticomimético de acción mixta, predominantemente INDIRECTA (libera noradrenalina), con efecto alfa y beta; produce taquifilaxia por depleción de reservas y sube FC y PA. Por eso falla en pacientes catecolamina-depletados.",
+      "explanation_wrong": "No es alfa puro ni beta-2 selectivo. Su acción es mixta, sobre todo indirecta (liberación de noradrenalina), con taquifilaxia."
+    },
+    {
+      "id": "va-04",
+      "topic": "Vasopresores e Inótropos",
+      "question": "La noradrenalina es preferida en shock séptico como vasopresor de primera línea porque:",
+      "options": [
+        "Es beta-2 puro",
+        "Potente alfa-1 con beta-1 modesto: vasoconstricción con soporte inótropo, menos taquiarritmias que dopamina",
+        "Vasodilata",
+        "Solo actúa en receptores dopaminérgicos"
+      ],
+      "correct_index": 1,
+      "hint": "Guías Surviving Sepsis.",
+      "explanation_correct": "La noradrenalina combina vasoconstricción alfa-1 potente con inotropismo beta-1 modesto, elevando la PA con menos taquiarritmias que la dopamina; es el vasopresor de primera línea en shock séptico (Surviving Sepsis).",
+      "explanation_wrong": "No es beta-2 puro ni vasodilatador. Es alfa-1 potente + beta-1 modesto, con menos arritmias que la dopamina."
+    },
+    {
+      "id": "va-05",
+      "topic": "Vasopresores e Inótropos",
+      "question": "La vasopresina eleva la PA por un mecanismo independiente de receptores adrenérgicos:",
+      "options": [
+        "Agonismo beta-1",
+        "Agonismo de receptores V1 en músculo liso vascular (útil en shock vasopléjico y acidosis)",
+        "Bloqueo de canales de Ca2+",
+        "Agonismo alfa-2"
+      ],
+      "correct_index": 1,
+      "hint": "Útil cuando las catecolaminas fallan por acidosis.",
+      "explanation_correct": "La vasopresina actúa sobre receptores V1 vasculares causando vasoconstricción independiente del sistema adrenérgico, útil como segunda línea en shock séptico refractario y en vasoplejía/acidosis donde las catecolaminas pierden eficacia.",
+      "explanation_wrong": "No actúa por vía adrenérgica (beta/alfa) ni bloquea calcio. Su efecto presor es por receptores V1, útil en acidosis/vasoplejía."
+    },
+    {
+      "id": "va-06",
+      "topic": "Vasopresores e Inótropos",
+      "question": "La dobutamina es útil en falla cardíaca/shock cardiogénico por su perfil:",
+      "options": [
+        "Alfa-1 puro vasoconstrictor",
+        "Beta-1 predominante (inótropo/cronótropo) con beta-2 (vasodilatación leve), aumenta gasto cardíaco",
+        "Dopaminérgico renal",
+        "Antagonista beta"
+      ],
+      "correct_index": 1,
+      "hint": "Inótropo con leve reducción de postcarga.",
+      "explanation_correct": "La dobutamina es agonista beta-1 predominante (aumenta contractilidad y FC) con efecto beta-2 vasodilatador leve, elevando el gasto cardíaco y reduciendo levemente la postcarga; útil en shock cardiogénico. Riesgo: taquiarritmias e hipotensión si hay hipovolemia.",
+      "explanation_wrong": "No es alfa puro ni dopaminérgico. Es beta-1 predominante (inótropo) con beta-2 leve; sube el gasto cardíaco."
+    },
+    {
+      "id": "va-07",
+      "topic": "Vasopresores e Inótropos",
+      "question": "La adrenalina a dosis bajas vs altas cambia su predominio de receptores:",
+      "options": [
+        "Siempre alfa",
+        "Dosis bajas: predominio beta (inotropismo, vasodilatación beta-2); dosis altas: predominio alfa (vasoconstricción)",
+        "Siempre beta",
+        "No es dosis-dependiente"
+      ],
+      "correct_index": 1,
+      "hint": "Efecto bifásico dependiente de dosis.",
+      "explanation_correct": "A dosis bajas predomina el efecto beta (beta-1 inótropo/cronótropo y beta-2 vasodilatador, pudiendo bajar la PAD); a dosis altas domina el efecto alfa-1 con vasoconstricción intensa. Es el fármaco de la anafilaxia y del paro.",
+      "explanation_wrong": "El efecto de la adrenalina SÍ es dosis-dependiente: beta a dosis bajas, alfa a dosis altas."
+    },
+    {
+      "id": "va-08",
+      "topic": "Vasopresores e Inótropos",
+      "question": "Fármaco de primera línea en anafilaxia y su vía preferida:",
+      "options": [
+        "Corticoides IV",
+        "Adrenalina intramuscular (cara anterolateral del muslo) precoz",
+        "Antihistamínicos orales",
+        "Vasopresina IV"
+      ],
+      "correct_index": 1,
+      "hint": "Precoz, IM, antes que cualquier otra medida.",
+      "explanation_correct": "La adrenalina IM precoz (muslo anterolateral) es la primera línea en anafilaxia: revierte broncoespasmo, edema y vasoplejía. Corticoides y antihistamínicos son coadyuvantes de segunda línea, no sustituyen a la adrenalina.",
+      "explanation_wrong": "Corticoides y antihistamínicos son coadyuvantes, no primera línea. La adrenalina IM precoz es el tratamiento de elección."
+    },
+    {
+      "id": "cr-01",
+      "topic": "Crisis en Pabellón",
+      "question": "Signo precoz más sensible de hipertermia maligna intraoperatoria:",
+      "options": [
+        "Fiebre",
+        "Aumento inexplicado del EtCO2 (hipercapnia) pese a aumentar la ventilación minuto",
+        "Bradicardia",
+        "Hipotensión aislada"
+      ],
+      "correct_index": 1,
+      "hint": "La fiebre es tardía; algo metabólico aparece antes.",
+      "explanation_correct": "El aumento inexplicado y sostenido del EtCO2 (hipermetabolismo) es el signo más precoz y sensible, junto con taquicardia, rigidez (a veces maseterina) y acidosis; la hipertermia es un signo TARDÍO. Gatillantes: halogenados y succinilcolina.",
+      "explanation_wrong": "La fiebre es un signo TARDÍO. El más precoz y sensible es el ascenso inexplicado del EtCO2 por hipermetabolismo."
+    },
+    {
+      "id": "cr-02",
+      "topic": "Crisis en Pabellón",
+      "question": "Tratamiento específico de la hipertermia maligna:",
+      "options": [
+        "Bicarbonato solamente",
+        "Dantroleno IV (2.5 mg/kg, repetir), suspender gatillantes, enfriar y tratar hiperkalemia/acidosis",
+        "Betabloqueo",
+        "Sugammadex"
+      ],
+      "correct_index": 1,
+      "hint": "Un antagonista del canal de liberación de calcio (RyR1).",
+      "explanation_correct": "El dantroleno (2.5 mg/kg IV, repetible hasta control) inhibe la liberación de calcio del retículo sarcoplásmico (RyR1), revirtiendo el hipermetabolismo. Además: suspender halogenados/succinilcolina, hiperventilar con O2 100%, enfriar y tratar hiperkalemia, acidosis y arritmias.",
+      "explanation_wrong": "Ni el bicarbonato solo, ni betabloqueo, ni sugammadex tratan la HM. El específico es el dantroleno, más medidas de soporte."
+    },
+    {
+      "id": "cr-03",
+      "topic": "Crisis en Pabellón",
+      "question": "En LAST con paro cardíaco, además de RCP, la clave farmacológica y una precaución:",
+      "options": [
+        "Vasopresina en bolo alto",
+        "Emulsión lipídica 20% + adrenalina en dosis BAJAS (≤1 µg/kg), evitando vasopresina, betabloqueadores y bloqueadores de canales de Ca2+",
+        "Solo desfibrilación",
+        "Flumazenil"
+      ],
+      "correct_index": 1,
+      "hint": "El manejo difiere del ACLS estándar.",
+      "explanation_correct": "En LAST se usa emulsión lipídica al 20% precoz, y si se requiere adrenalina se usan dosis BAJAS (≤1 µg/kg); se evitan vasopresina, betabloqueadores, bloqueadores de canales de Ca2+ y anestésicos locales. La RCP puede ser prolongada (considerar bypass/ECMO).",
+      "explanation_wrong": "No se usan bolos altos de vasopresina ni flumazenil. La clave es emulsión lipídica 20% + adrenalina en dosis bajas, evitando ciertos fármacos."
+    },
+    {
+      "id": "cr-04",
+      "topic": "Crisis en Pabellón",
+      "question": "En una situación 'no intubo, no oxigeno' (CICO) el paso final del algoritmo de vía aérea difícil es:",
+      "options": [
+        "Reintentar laringoscopia directa repetidamente",
+        "Acceso quirúrgico frontal del cuello (cricotiroidotomía)",
+        "Despertar al paciente",
+        "Ventilación con máscara a dos manos indefinidamente"
+      ],
+      "correct_index": 1,
+      "hint": "Cuando fallan intubación, DSG y ventilación con máscara.",
+      "explanation_correct": "Ante CICO (fallan intubación, dispositivo supraglótico y ventilación con máscara), el algoritmo de la Difficult Airway Society indica acceso quirúrgico frontal del cuello (cricotiroidotomía) sin demora para restablecer oxigenación.",
+      "explanation_wrong": "Reintentar laringoscopia o ventilar indefinidamente pierde tiempo vital. En CICO el paso final es la cricotiroidotomía (acceso frontal del cuello)."
+    },
+    {
+      "id": "cr-05",
+      "topic": "Crisis en Pabellón",
+      "question": "Marcador de laboratorio que confirma anafilaxia perioperatoria (retrospectivamente):",
+      "options": [
+        "Dímero-D",
+        "Triptasa sérica elevada (tomada 1-2 h post-evento y comparada con basal)",
+        "Procalcitonina",
+        "Lactato aislado"
+      ],
+      "correct_index": 1,
+      "hint": "Refleja degranulación mastocitaria.",
+      "explanation_correct": "La triptasa sérica (idealmente seriada: durante el evento, a la 1-2 h y basal a las 24 h) confirma degranulación mastocitaria y apoya el diagnóstico de anafilaxia; luego se deriva a estudio alergológico para identificar el agente (frecuentes: BNM, antibióticos, látex, clorhexidina).",
+      "explanation_wrong": "No es dímero-D, procalcitonina ni lactato. La triptasa sérica elevada confirma la degranulación mastocitaria de la anafilaxia."
+    },
+    {
+      "id": "cr-06",
+      "topic": "Crisis en Pabellón",
+      "question": "En hiperkalemia grave con cambios ECG intraoperatorios, la primera medida para estabilizar la membrana miocárdica:",
+      "options": [
+        "Insulina + glucosa",
+        "Gluconato o cloruro de calcio IV",
+        "Salbutamol nebulizado",
+        "Resinas de intercambio"
+      ],
+      "correct_index": 1,
+      "hint": "Estabiliza el miocardio sin bajar el potasio.",
+      "explanation_correct": "El calcio IV (gluconato/cloruro) estabiliza la membrana miocárdica de forma inmediata (antagoniza el efecto del K+ sobre el potencial), aunque no reduce la kalemia. Luego se redistribuye el potasio (insulina-glucosa, betaagonistas, bicarbonato) y se elimina (diuréticos, diálisis, resinas).",
+      "explanation_wrong": "Insulina-glucosa y salbutamol redistribuyen (efecto no inmediato sobre la membrana) y las resinas eliminan lento. La PRIMERA medida estabilizadora es el calcio IV."
+    },
+    {
+      "id": "mp-01",
+      "topic": "Medicina Perioperatoria",
+      "question": "La lesión miocárdica tras cirugía no cardíaca (MINS) se define principalmente por:",
+      "options": [
+        "Dolor torácico típico obligatorio",
+        "Elevación de troponina de origen isquémico en los primeros 30 días, con o sin síntomas ni cambios ECG",
+        "Supradesnivel ST siempre presente",
+        "Elevación de CK-MB exclusivamente"
+      ],
+      "correct_index": 1,
+      "hint": "La mayoría son asintomáticos.",
+      "explanation_correct": "MINS es la elevación de troponina de causa isquémica dentro de los 30 días postoperatorios, frecuentemente SIN dolor torácico ni cambios ECG (silente), y se asocia a mayor mortalidad a 30 días. De ahí el interés en la vigilancia sistemática de troponina en pacientes de riesgo.",
+      "explanation_wrong": "MINS no requiere dolor torácico ni supradesnivel ST; la mayoría son silentes. Se define por elevación isquémica de troponina en 30 días."
+    },
+    {
+      "id": "mp-02",
+      "topic": "Medicina Perioperatoria",
+      "question": "Sobre los IECA/ARA-II el día de la cirugía, la conducta más apoyada es:",
+      "options": [
+        "Continuarlos siempre sin excepción",
+        "Considerar suspenderlos la mañana de la cirugía por riesgo de hipotensión intraoperatoria refractaria",
+        "Duplicar la dosis",
+        "Cambiarlos a betabloqueo"
+      ],
+      "correct_index": 1,
+      "hint": "Balance entre hipotensión intraoperatoria y control tensional.",
+      "explanation_correct": "Muchos protocolos sugieren omitir IECA/ARA-II la mañana de la cirugía por asociación con hipotensión intraoperatoria (a veces refractaria a fenilefrina, requiriendo vasopresina); la decisión se individualiza según indicación (p.ej., insuficiencia cardíaca). Los betabloqueadores crónicos, en cambio, se continúan.",
+      "explanation_wrong": "No hay consenso de continuarlos siempre; el patrón más apoyado es considerar omitirlos ese día por hipotensión intraoperatoria. No se duplican ni se cambian a betabloqueo."
+    },
+    {
+      "id": "mp-03",
+      "topic": "Medicina Perioperatoria",
+      "question": "Los betabloqueadores crónicos en el perioperatorio deben:",
+      "options": [
+        "Suspenderse siempre 48 h antes",
+        "Continuarse para evitar el rebote adrenérgico; NO iniciarse de novo en dosis altas justo antes de cirugía (riesgo POISE)",
+        "Iniciarse de novo en todos los pacientes",
+        "Cambiarse por IECA"
+      ],
+      "correct_index": 1,
+      "hint": "Recuerda las lecciones del trial POISE.",
+      "explanation_correct": "Los betabloqueadores crónicos se CONTINÚAN (suspenderlos causa rebote isquémico/taquicardia). El inicio de novo agresivo justo antes de cirugía (POISE, Lancet 2008) redujo IAM pero AUMENTÓ mortalidad total y ACV por hipotensión/bradicardia; si se inician, debe ser con antelación y titulados.",
+      "explanation_wrong": "No se suspenden ni se sustituyen: se continúan. Lo que NO debe hacerse es iniciarlos de novo en dosis altas justo antes de cirugía (POISE)."
+    },
+    {
+      "id": "mp-04",
+      "topic": "Medicina Perioperatoria",
+      "question": "Tiempo de suspensión previo a bloqueo neuroaxial para un anticoagulante depende del fármaco. Ejemplo con HBPM a dosis profiláctica:",
+      "options": [
+        "No requiere espera",
+        "Esperar ~12 h (profiláctica) y ~24 h (terapéutica) antes de la punción neuroaxial",
+        "Esperar 1 h",
+        "Nunca es seguro"
+      ],
+      "correct_index": 1,
+      "hint": "Guías ASRA de anticoagulación y neuroaxial.",
+      "explanation_correct": "Para HBPM se recomienda ~12 h desde la última dosis profiláctica y ~24 h desde una terapéutica antes de la punción/retiro de catéter, para minimizar el riesgo de hematoma epidural (ASRA). Los DOAC tienen ventanas propias según fármaco y función renal.",
+      "explanation_wrong": "El bloqueo neuroaxial con HBPM sí requiere espera (no es inmediato ni imposible): ~12 h profiláctica y ~24 h terapéutica según ASRA."
+    },
+    {
+      "id": "mp-05",
+      "topic": "Medicina Perioperatoria",
+      "question": "La complicación temida de un bloqueo neuroaxial en paciente anticoagulado es:",
+      "options": [
+        "Cefalea postpunción",
+        "Hematoma epidural con compresión medular (emergencia neuroquirúrgica)",
+        "Náuseas",
+        "Retención urinaria"
+      ],
+      "correct_index": 1,
+      "hint": "Requiere descompresión precoz para evitar paraplejia.",
+      "explanation_correct": "El hematoma epidural puede comprimir la médula y causar déficit neurológico irreversible; la ventana para descompresión quirúrgica es corta (idealmente <8 h). Por eso las estrictas ventanas de tiempo con anticoagulantes y la vigilancia neurológica postbloqueo.",
+      "explanation_wrong": "La cefalea postpunción, náuseas y retención son molestas pero no catastróficas. El riesgo grave del paciente anticoagulado es el hematoma epidural compresivo."
+    },
+    {
+      "id": "mp-06",
+      "topic": "Medicina Perioperatoria",
+      "question": "Profilaxis de náuseas y vómitos postoperatorios (PONV): estrategia basada en evidencia en paciente de alto riesgo (Apfel):",
+      "options": [
+        "Un solo fármaco siempre basta",
+        "Abordaje multimodal: combinar fármacos de distintas clases (p.ej. ondansetrón + dexametasona ± droperidol) y reducir factores de riesgo",
+        "Solo medidas no farmacológicas",
+        "Aumentar opioides"
+      ],
+      "correct_index": 1,
+      "hint": "El riesgo se suma; la profilaxis también.",
+      "explanation_correct": "En alto riesgo (escala de Apfel: mujer, no fumador, antecedente de PONV/cinetosis, uso de opioides) se combinan antieméticos de mecanismos distintos (antagonista 5-HT3, corticoide, antidopaminérgico) y se reduce el riesgo basal (anestesia con propofol/TIVA, menos opioides, evitar N2O).",
+      "explanation_wrong": "Un solo fármaco es insuficiente en alto riesgo, y subir opioides empeora PONV. La estrategia es multimodal con fármacos de clases distintas y reducción de factores de riesgo."
+    },
+    {
+      "id": "mp-07",
+      "topic": "Medicina Perioperatoria",
+      "question": "El ácido tranexámico reduce el sangrado quirúrgico por su mecanismo:",
+      "options": [
+        "Aumenta plaquetas",
+        "Antifibrinolítico: inhibe la activación del plasminógeno a plasmina, estabilizando el coágulo",
+        "Vasoconstricción directa",
+        "Aporta factores de coagulación"
+      ],
+      "correct_index": 1,
+      "hint": "Análogo de lisina que bloquea la fibrinólisis.",
+      "explanation_correct": "El ácido tranexámico es análogo de la lisina que bloquea los sitios de unión del plasminógeno a la fibrina, impidiendo su conversión a plasmina y la degradación del coágulo. Reduce sangrado y transfusión (CRASH-2 en trauma, uso amplio en cirugía y HPP).",
+      "explanation_wrong": "No aumenta plaquetas ni aporta factores ni vasoconstriñe: es antifibrinolítico (inhibe plasminógeno→plasmina), estabilizando el coágulo."
+    }
+  ]
+}
